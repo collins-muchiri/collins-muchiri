@@ -53,18 +53,45 @@ I am particularly interested in systems that work beyond a technical demo: repro
 | [**Python Raft Consensus**](https://github.com/collins-muchiri/python-raft-consensus) | A from-scratch implementation exploring distributed consensus and fault-tolerant systems. |
 | [**Kamama Portfolio**](https://github.com/collins-muchiri/kamama-portfolio) | My portfolio site and a collection of systems spanning governance, AI, and enterprise operations. |
 
-## Learning resources
+## Open learning resources
 
-I maintain an open-source R curriculum built for practical, self-directed learning, with examples relevant to Kenya and East Africa.
+I maintain three free, open-source curricula for learners building practical data-analysis, data-science and AI skills. They are designed around hands-on work, reproducible methods and portfolio evidence—not just watching lessons.
 
-**[Kamama 2026 R Data Science Course](https://github.com/collins-muchiri/Kamama_2026_R_Data_Science_Course)**
+### 1. [Kamama Data Analysis Academy — Python + R](https://github.com/collins-muchiri/kamama-data-analysis-academy)
 
-- 41 modules, from R foundations through statistics, machine learning, and reproducible research.
-- Guided exercises, independent practice, solutions, assessments, and tiered capstones.
-- Free YouTube walkthroughs and a hands-on task for every module.
-- No paid learning platform required.
+<sub>24 weeks · beginner to advanced research practice · Python and R</sub>
 
-Start with the [course README](https://github.com/collins-muchiri/Kamama_2026_R_Data_Science_Course#readme) or go directly to the [YouTube + practical pathway](https://github.com/collins-muchiri/Kamama_2026_R_Data_Science_Course/blob/main/resources/youtube-practice-pathway.md).
+A paired-language pathway covering the full analytical lifecycle: analytical thinking, data ethics, programming, spreadsheets, SQL, data cleaning, statistics, visualization, machine learning, forecasting, NLP, geospatial analysis, causal inference and reproducible research.
+
+- [24-week syllabus](https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/curriculum/24-week-syllabus.md) · [Learning calendar](https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/curriculum/learning-calendar.md)
+- [Free learning resource catalogue](https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/curriculum/resources.md) · [Dataset source register](https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/data/DATA_SOURCES.md)
+
+### 2. [AI & ML Course Complete](https://github.com/collins-muchiri/ai-ml-course-complete)
+
+<sub>27 units · 4 progressive levels · Python-first AI and machine learning</sub>
+
+A specialization that moves from Python and core data libraries into classical machine learning, deep learning, NLP, transformers, generative models, LLM engineering, MLOps and research reproduction. Each unit combines concepts, a notebook lab, assessment and project work.
+
+- [Beginner level — start with Python foundations](https://github.com/collins-muchiri/ai-ml-course-complete/tree/main/level-1-beginner)
+- [Free toolchain and compute options](https://github.com/collins-muchiri/ai-ml-course-complete/blob/main/resources/TOOLS.md) · [Dataset catalogue](https://github.com/collins-muchiri/ai-ml-course-complete/blob/main/resources/DATASETS.md)
+- [Video lesson library](https://github.com/collins-muchiri/ai-ml-course-complete/blob/main/resources/YOUTUBE_LIBRARY.md) · [Research papers](https://github.com/collins-muchiri/ai-ml-course-complete/blob/main/resources/RESEARCH_PAPERS.md)
+
+### 3. [Kamama 2026 R Data Science Course](https://github.com/collins-muchiri/Kamama_2026_R_Data_Science_Course)
+
+<sub>41 modules · 9 stages · Fast, Standard and Deep pacing tracks</sub>
+
+A self-contained R curriculum with a strong Kenya and East Africa learning context. It covers R programming, data acquisition and cleaning, EDA, visualization, inferential statistics, regression, experimental design, causal reasoning, Bayesian foundations, machine learning, automation and reproducible reporting.
+
+- [Syllabus and stage map](https://github.com/collins-muchiri/Kamama_2026_R_Data_Science_Course/blob/main/SYLLABUS.md) · [Choose a learning pace](https://github.com/collins-muchiri/Kamama_2026_R_Data_Science_Course/blob/main/docs/LEARNING_PATH.md)
+- [Module-by-module YouTube + practical pathway](https://github.com/collins-muchiri/Kamama_2026_R_Data_Science_Course/blob/main/resources/youtube-practice-pathway.md)
+- [Dataset catalogue](https://github.com/collins-muchiri/Kamama_2026_R_Data_Science_Course/blob/main/data/DATASETS.md) · [Assessment framework](https://github.com/collins-muchiri/Kamama_2026_R_Data_Science_Course/blob/main/assessments/ASSESSMENT_FRAMEWORK.md)
+
+### Suggested learning route
+
+Start with the **Data Analysis Academy** for broad foundations in both Python and R. Then choose a specialization: use **AI & ML Course Complete** for a deeper Python-first AI pathway, or the **R Data Science Course** for a focused, R-based route with additional applied statistics, assessments and portfolio work.
+
+All three are free to access. Review each repository's setup instructions, data licences and compute requirements before starting. Course completion depends on producing and validating the exercises and projects—not simply finishing the videos.
+
 
 ## Technical toolkit
 
