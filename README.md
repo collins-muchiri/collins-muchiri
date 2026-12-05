@@ -39,7 +39,7 @@ I aim to connect technical work to a clear operational question. That means unde
 | --- | --- |
 | [**East Africa SDG Statistical Analysis**](https://github.com/collins-muchiri/mck-sdg-east-africa-analysis) | Reproducible analysis of public UN SDG data. Covers sampling, bias, confidence intervals, confounding, regression diagnostics, statistical power and difference-in-differences. Includes a programme-facing brief and documented limitations. |
 | [**Humanitarian Data Science Project**](https://github.com/collins-muchiri/humanitarian-data-project) | Multi-source analysis using EM-DAT disaster records, UNHCR displacement statistics and World Bank indicators, with a reproducible Python workflow. |
-| [**Humanitarian MEAL Boot Camp**](https://github.com/collins-muchiri/humanitarian-data-project/tree/main/training/meal-bootcamp) | A practical 20-day humanitarian MEAL programme with daily field missions, facilitator session plans, synthetic training data, a KoboToolbox exercise and portfolio-based assessment. |
+| [**Humanitarian MEAL Boot Camp**](https://github.com/collins-muchiri/humanitarian-meal-bootcamp) | A practical 20-day humanitarian MEAL programme with daily field missions, facilitator session plans, synthetic training data, a KoboToolbox exercise and portfolio-based assessment. |
 | [**Kenya Childhood Malnutrition Risk Prediction**](https://github.com/collins-muchiri/kenya-malnutrition-risk-prediction) · [Live dashboard](https://kmal.vercel.app) | A planning-oriented machine learning and data quality workflow with national and county-level views. It is not a clinical diagnostic tool. |
 | [**Dashboard to Insight**](https://github.com/collins-muchiri/mck-dashboard-to-insight) | A worked example of moving from dashboard signals to analysis and programme action. All data in this case study is synthetic. |
 | [**Responsible Data Quality Engine**](https://github.com/collins-muchiri/responsible-dq-engine) | A local-first command-line tool for auditing ODK and KoboToolbox survey exports and XLSForms for quality failures and privacy risks. Demo fixtures are synthetic. |
@@ -71,6 +71,7 @@ A paired-language pathway covering analytical thinking, data ethics, programming
 
 - [Course website](https://collins-muchiri.github.io/kamama-data-analysis-academy/)
 - [24-week syllabus](https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/curriculum/24-week-syllabus.md)
+- [24 decision-first unit notes](https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/curriculum/DECISION_FIRST_NOTES.md)
 - [Learning calendar](https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/curriculum/learning-calendar.md)
 - [Learning resources](https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/curriculum/resources.md)
 - [Dataset source register](https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/data/DATA_SOURCES.md)
@@ -82,6 +83,7 @@ A paired-language pathway covering analytical thinking, data ethics, programming
 A practical pathway from Python foundations and core data libraries to classical machine learning, deep learning, natural language processing, transformers, generative models, LLM engineering, MLOps and research reproduction.
 
 - [Course website](https://collins-muchiri.github.io/ai-ml-course-complete/)
+- [27 decision-first unit notes](https://github.com/collins-muchiri/ai-ml-course-complete/blob/main/DECISION_FIRST_NOTES.md)
 - [Beginner level](https://github.com/collins-muchiri/ai-ml-course-complete/tree/main/level-1-beginner)
 - [Free tools and compute options](https://github.com/collins-muchiri/ai-ml-course-complete/blob/main/resources/TOOLS.md)
 - [Dataset catalogue](https://github.com/collins-muchiri/ai-ml-course-complete/blob/main/resources/DATASETS.md)
@@ -94,6 +96,7 @@ A practical pathway from Python foundations and core data libraries to classical
 A structured R curriculum covering programming, data acquisition, data cleaning, exploratory analysis, visualisation, inferential statistics, regression, experimental design, causal reasoning, Bayesian foundations, machine learning, automation and reproducible reporting. Examples include Kenya and East Africa learning contexts.
 
 - [Course website](https://collins-muchiri.github.io/Kamama_2026_R_Data_Science_Course/)
+- [41 decision-first module notes](https://github.com/collins-muchiri/Kamama_2026_R_Data_Science_Course/blob/main/docs/DECISION_FIRST_NOTES.md)
 - [Syllabus and stage map](https://github.com/collins-muchiri/Kamama_2026_R_Data_Science_Course/blob/main/SYLLABUS.md)
 - [Learning paths](https://github.com/collins-muchiri/Kamama_2026_R_Data_Science_Course/blob/main/docs/LEARNING_PATH.md)
 - [Video and practical pathway](https://github.com/collins-muchiri/Kamama_2026_R_Data_Science_Course/blob/main/resources/youtube-practice-pathway.md)
@@ -106,16 +109,19 @@ A structured R curriculum covering programming, data acquisition, data cleaning,
 A project-based learning path for building business applications and workflow automation with Microsoft Power Platform. The curriculum includes app design, data modelling, Power Fx, automated workflows, approvals, security, governance and professional learning tracks.
 
 - [Course website](https://collins-muchiri.github.io/power-platform-academy/)
+- [14 decision-first module notes](https://github.com/collins-muchiri/power-platform-academy/blob/main/docs/DECISION_FIRST_NOTES.md)
 - [Course map and learning route](https://github.com/collins-muchiri/power-platform-academy/blob/main/docs/index.md)
 - [Staff and Attendance Management project](https://github.com/collins-muchiri/power-platform-academy/tree/main/docs/projects/staff-attendance)
 
 ### 5. [Humanitarian MEAL Boot Camp](https://github.com/collins-muchiri/humanitarian-meal-bootcamp)
 
-**15 modules | 60 lessons | 3 progressive levels | 20-day accelerated route**
+**15 modules | 60 lessons | 20-day boot camp | 24-chapter MEAL Mastery track**
 
-A practical Monitoring, Evaluation, Accountability and Learning curriculum built around the fictional Project TUMAINI humanitarian response. Learners develop an integrated MEAL system through needs analysis, results architecture, indicator design, data collection, data quality assurance, analysis, accountability, evaluation, reporting and adaptive learning. The programme includes seven cumulative portfolio projects, synthetic datasets, KoboToolbox exercises, facilitator resources and competency-based assessment.
+A two-track Monitoring, Evaluation, Accountability and Learning curriculum. Project TUMAINI provides a 20-day humanitarian response simulation, while MEAL Mastery develops advanced practice across 24 chapters. Learners build indicator registers, digital tools, DQA workflows, analysis, accountability mechanisms, evaluation and an integrated capstone using clearly labelled synthetic training data.
 
 - [Interactive MEAL Field Lab](https://collins-muchiri.github.io/humanitarian-meal-bootcamp/)
+- [44 decision-first notes: 24 Mastery chapters and 20 boot camp days](https://collins-muchiri.github.io/humanitarian-meal-bootcamp/decision-first-notes.html)
+- [Markdown notes and cohort feedback standard](https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/curriculum/DECISION_FIRST_NOTES.md)
 - [Master curriculum](https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/curriculum/MASTER_CURRICULUM.md)
 - [Learning pathways](https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/curriculum/LEARNING_PATHWAYS.md)
 - [Assessment framework](https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/curriculum/ASSESSMENT_FRAMEWORK.md)
