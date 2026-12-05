@@ -109,11 +109,24 @@ A project-based learning path for building business applications and workflow au
 - [Course map and learning route](https://github.com/collins-muchiri/power-platform-academy/blob/main/docs/index.md)
 - [Staff and Attendance Management project](https://github.com/collins-muchiri/power-platform-academy/tree/main/docs/projects/staff-attendance)
 
+### 5. [Humanitarian MEAL Boot Camp](https://github.com/collins-muchiri/humanitarian-meal-bootcamp)
+
+**15 modules | 60 lessons | 3 progressive levels | 20-day accelerated route**
+
+A practical Monitoring, Evaluation, Accountability and Learning curriculum built around the fictional Project TUMAINI humanitarian response. Learners develop an integrated MEAL system through needs analysis, results architecture, indicator design, data collection, data quality assurance, analysis, accountability, evaluation, reporting and adaptive learning. The programme includes seven cumulative portfolio projects, synthetic datasets, KoboToolbox exercises, facilitator resources and competency-based assessment.
+
+- [Interactive MEAL Field Lab](https://collins-muchiri.github.io/humanitarian-meal-bootcamp/)
+- [Master curriculum](https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/curriculum/MASTER_CURRICULUM.md)
+- [Learning pathways](https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/curriculum/LEARNING_PATHWAYS.md)
+- [Assessment framework](https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/curriculum/ASSESSMENT_FRAMEWORK.md)
+- [Facilitator handbook](https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/facilitators/FACILITATOR_HANDBOOK.md)
+- [Synthetic data and DQA guide](https://github.com/collins-muchiri/humanitarian-meal-bootcamp/tree/main/tools/data)
+
 ### Suggested learning route
 
-Start with the Data Analysis Academy to build broad analytical foundations in Python and R. Continue with the R course for deeper statistical practice or the AI and ML course for a Python-first machine learning pathway. Use the Power Platform Academy to learn how to turn operational requirements into applications and automated workflows.
+Build broad analytical foundations with the Data Analysis Academy, then deepen statistical practice with the R course or follow the AI and ML pathway for predictive modelling and applied AI. Study the Humanitarian MEAL Boot Camp to apply evidence, accountability and learning methods in humanitarian programmes. Use the Power Platform Academy to translate operational requirements into applications, structured data systems and automated workflows.
 
-Course progress should be measured through completed exercises, working projects, documented methods and validated results.
+Learners should demonstrate progress through completed exercises, working projects, documented methods, validated results and clear explanations of limitations. Each academy can also be studied independently according to prior experience and learning goals.
 
 ## Technical toolkit
 
