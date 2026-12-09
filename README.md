@@ -91,6 +91,37 @@ A Python implementation of the Raft consensus algorithm.
 - **[ISP Field Operations Automation](https://github.com/collins-muchiri/isp-field-ops-automation):** field-job management and technician workflows for internet service providers.
 - **[Humanitarian Data Project](https://github.com/collins-muchiri/humanitarian-data-project):** reproducible analysis joining open disaster, displacement and development datasets.
 
+## Open learning platforms and curricula
+
+I also design structured learning systems that combine curriculum architecture, practical exercises, assessments, projects and interactive course websites.
+
+### Data, statistics and AI
+
+| Learning platform | What learners can work through | Course |
+|---|---|---|
+| **Kamama Data Analysis Academy** | A 24-week, project-led Python and R curriculum covering analytical thinking, SQL, data quality, statistics, visualisation, machine learning and research practice. | [Open course](https://collins-muchiri.github.io/kamama-data-analysis-academy/) · [Source and syllabus](https://github.com/collins-muchiri/kamama-data-analysis-academy) |
+| **AI & ML Course Complete** | 27 units across four progressive levels, with notebook labs, mini-projects, assessments and four capstone projects, from Python foundations to deep learning, LLM engineering and research practice. | [Open course](https://collins-muchiri.github.io/ai-ml-course-complete/) · [Source curriculum](https://github.com/collins-muchiri/ai-ml-course-complete) |
+| **Kamama 2026 R Data Science Course** | A staged R curriculum with 41 modules, guided and independent exercises, assessments, reproducibility work and tiered capstones. | [Open course](https://collins-muchiri.github.io/Kamama_2026_R_Data_Science_Course/) · [Source curriculum](https://github.com/collins-muchiri/Kamama_2026_R_Data_Science_Course) |
+
+### Applied professional learning
+
+| Learning platform | What learners can work through | Course |
+|---|---|---|
+| **Power Platform Academy** | A 14-module independent curriculum for Power Apps and Power Automate, with role-based pathways, an interactive roadmap, quizzes, an expression simulator and project guides. | [Open learner portal](https://collins-muchiri.github.io/power-platform-academy/) · [Full documentation](https://collins-muchiri.github.io/power-platform-academy/documentation/) · [Source](https://github.com/collins-muchiri/power-platform-academy) |
+| **Humanitarian MEAL Boot Camp** | A 15-module, 60-lesson curriculum with an accelerated 20-day field simulation, seven cumulative portfolio projects and a fictional flood-response case study using synthetic data. | [Open MEAL Field Lab](https://collins-muchiri.github.io/humanitarian-meal-bootcamp/) · [Source curriculum](https://github.com/collins-muchiri/humanitarian-meal-bootcamp) |
+
+### Research-oriented machine learning curriculum
+
+**[Machine Learning Complete: Foundations, Engineering and Research](https://github.com/collins-muchiri/machine-learning-from-zero-to-research)**
+
+A longer-form curriculum connecting programming and mathematics foundations to machine learning, deep learning, engineering and research practice.
+
+[Open learning website](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/) · [Visual learning gallery](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/visual-learning-gallery/)
+
+**Development status:** the repository documents published teaching packages for Modules 00–11; Module 12 is an implementation candidate under review, while Modules 13–28 remain curriculum outlines. The published-module count is not the same as the full planned curriculum.
+
+These are independent educational projects, not accredited qualifications or official vendor certifications. Each course repository describes its learning scope, prerequisites, assessments and limitations.
+
 ## Engineering toolkit
 
 | Area | Technologies evidenced in the repositories |
